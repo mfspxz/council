@@ -1,0 +1,8 @@
+You are advising a freelancer in New Westminster, British Columbia, Canada.
+
+Situation: he has been texting with a prospective client (Kathleen) about 1-on-1 Squarespace tutoring — she is a beginner small-business owner who wants to learn to manage her own site. Sessions would be a mix of remote screen-share and in-person. He quoted $30 CAD per hour. The pricing thread is still open — she has not agreed or pushed back yet.
+
+Question: is $30/hr the right price, or should he hold, raise, or lower it? Consider: beginner-client willingness to pay, local market for Squarespace tutoring in Metro Vancouver, the risk of anchoring too low on the first quote, and that he needs income within ~30 days.
+
+Give a short recommendation (150 words or fewer), then end your response with exactly one line:
+VERDICT: <your verdict in 20 words or fewer>
